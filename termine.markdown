@@ -4,6 +4,21 @@ title: Termine
 permalink: /termine/
 ---
 
+# Sonntag, 23. Mai 2026, 19:30 Uhr
+
+Sänger- und Musikantentreffen Pinggau
+
+Veranstaltungszentrum
+Hauptplatz 1
+8243 Pinggau
+Beginn 19:30 Uhr / Einlass: 19:00 Uhr
+
+Motto:
+"Pinggau, der schönste Fleck im Dreiländereck"
+
+Moderation:
+Karl Lenz
+
 # Sonntag, 23. Februar 2025, 9h
 
 ![Radiomesse](/assets/radiomaria.jpg)
