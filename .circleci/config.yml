@@ -1,11 +1,10 @@
-defaults: &defaults
-  working_directory: ~/repo
-version: 2
+version: 2.1
+
 jobs:
   build:
-    <<: *defaults
     docker:
-      - image: circleci/ruby:latest
+      - image: cimg/ruby:3.3
+    working_directory: ~/repo
     environment:
       JEKYLL_ENV: production
       BUNDLE_PATH: ~/repo/vendor/bundle
@@ -13,13 +12,13 @@ jobs:
       - checkout
       - restore_cache:
           keys:
-            - rubygems-v1-{{ checksum "Gemfile.lock" }}
-            - rubygems-v1-fallback
+            - rubygems-v2-{{ checksum "Gemfile" }}
+            - rubygems-v2-
       - run:
           name: Bundle Install
           command: bundle check || bundle install
       - save_cache:
-          key: rubygems-v1-{{ checksum "Gemfile.lock" }}
+          key: rubygems-v2-{{ checksum "Gemfile" }}
           paths:
             - vendor/bundle
       - run:
@@ -29,10 +28,11 @@ jobs:
           root: ./
           paths:
             - _site
+
   deploy:
-    <<: *defaults
     docker:
-      - image: circleci/python:latest
+      - image: cimg/python:3.12
+    working_directory: ~/repo
     environment:
       S3_BUCKET_NAME: www.5-klang.at
     steps:
@@ -40,13 +40,13 @@ jobs:
           at: ./
       - run:
           name: Install AWS CLI
-          command: pip install awscli --upgrade --user
+          command: pip install --user awscli
       - run:
-          name: Upload to s3
+          name: Upload to S3
           command: ~/.local/bin/aws s3 sync ./_site s3://$S3_BUCKET_NAME/ --delete
+
 workflows:
-  version: 2
-  test-deploy:
+  build-deploy:
     jobs:
       - build
       - deploy:
