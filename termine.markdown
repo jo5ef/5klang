@@ -2,9 +2,11 @@
 layout: page
 title: Termine
 permalink: /termine/
+class: termine
+lead: Hier finden Sie unsere Auftritte, Sendungen und Veranstaltungen.
 ---
 
-# Sonntag, 23. Mai 2026, 19:30 Uhr
+# Samstag, 23. Mai 2026, 19:30 Uhr
 
 Sänger- und Musikantentreffen Pinggau
 

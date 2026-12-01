@@ -1,0 +1,14 @@
+---
+layout: default
+---
+<section class="page-hero">
+  <div class="wrapper">
+    <h1 class="page-title">{{ page.title | escape }}</h1>
+    {%- if page.lead %}
+    <p class="lead">{{ page.lead }}</p>
+    {%- endif %}
+  </div>
+</section>
+<article class="wrapper page-content {{ page.class }}">
+  {{ content }}
+</article>

@@ -1,0 +1,82 @@
+---
+layout: default
+---
+<section class="hero">
+  <div class="wrapper hero-inner">
+    <div class="hero-text">
+      <p class="eyebrow">Ensemble seit 2020</p>
+      <h1>Volksmusik aus der steirisch-burgenländischen Grenzregion</h1>
+      <p class="lead">Fünf Musikerinnen und Musiker, alte Notenschätze und eigene Kompositionen – neu bearbeitet und mit Freude gespielt.</p>
+      <div class="hero-actions">
+        <a class="button" href="#hoerproben">Hörproben</a>
+        <a class="button button-ghost" href="{{ '/termine/' | relative_url }}">Termine</a>
+      </div>
+    </div>
+    <figure class="hero-image">
+      <img src="{{ '/assets/gruppenfoto.jpg' | relative_url }}" alt="Das Ensemble 5-Klang mit Fagott, Violine, Harfe, Querflöte und Steirischer Harmonika" width="1024" height="768">
+      <figcaption>Beim Steirischen Sänger- &amp; Musikantentreffen</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrapper split">
+    <div class="prose">
+      <h2>Über uns</h2>
+      <p>Das Ensemble 5-Klang besteht seit 2020 und widmet sich der Volksmusik aus der steirisch/burgenländischen Grenzregion sowie der Volksmusik in der Zeit der burgenländischen Auswanderungsbewegung nach Amerika.</p>
+      <p>Noten aus alten Archivbeständen, Dachböden und eigene Kompositionen werden für diese Besetzungen bearbeitet und neu interpretiert.</p>
+    </div>
+    <figure class="photo">
+      <img src="{{ '/assets/aufnahme.jpg' | relative_url }}" alt="Das Ensemble bei einer Aufnahme" width="1003" height="440" loading="lazy">
+    </figure>
+  </div>
+</section>
+
+<section class="section section-paper">
+  <div class="wrapper split split-reverse">
+    <div class="prose">
+      <h2>Notenschätze aus Ollersdorf</h2>
+      <p>Jahrzehntelang lagen Notenblätter mit einer bestechend schönen Handschrift aus der Sammlung von Franz Strobl (Ollersdorf) unberührt in einem Archiv und kamen durch Zufall in den Besitz von Maria und Kurt. Einige dieser Stücke von 1900–1930 sind nun fix im Repertoire und wurden bereits vom ORF aufgenommen.</p>
+      <p>Man schaut 100 Jahre zurück und entdeckt, welche Musik im Burgenland gespielt wurde und welche Musikstücke der steirisch-burgenländischen Auswanderer wieder ihren Weg zurück in die alte Heimat gefunden haben.</p>
+    </div>
+    <div class="photo-stack">
+      <figure class="photo">
+        <img src="{{ '/assets/noten.jpg' | relative_url }}" alt="Handschriftliches Notenmaterial aus Ollersdorf" width="814" height="560" loading="lazy">
+        <figcaption>Notenmaterial aus Ollersdorf</figcaption>
+      </figure>
+      <figure class="photo photo-small">
+        <img src="{{ '/assets/hamburg.jpg' | relative_url }}" alt="Historisches Plakat der Hamburg-Amerika Linie" width="335" height="448" loading="lazy">
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="besetzung">
+  <div class="wrapper">
+    <h2 class="section-title">Besetzung</h2>
+    <ul class="members">
+      {%- for m in site.data.besetzung %}
+      <li class="member">
+        <p class="member-instrument">{{ m.instrument }}</p>
+        <p class="member-name">{{ m.name }}</p>
+        <p class="member-text">{{ m.text }}</p>
+      </li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="section section-dark" id="hoerproben">
+  <div class="wrapper narrow">
+    <h2 class="section-title">Hörproben</h2>
+    {% include tracks.html %}
+  </div>
+</section>
+
+<section class="section" id="kontakt">
+  <div class="wrapper narrow center">
+    <h2 class="section-title">Kontakt</h2>
+    <p class="lead">Für Anfragen und Auftritte wenden Sie sich gerne an:</p>
+    {% include kontakt.html %}
+  </div>
+</section>

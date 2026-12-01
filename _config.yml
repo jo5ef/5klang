@@ -4,7 +4,20 @@ description: >- # this means to ignore newlines until "baseurl:"
   Eine fünfköpfige Volksmusikgruppe aus dem Südosten Österreichs.
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://www.5-klang.at" # the base hostname & protocol for your site, e.g. http://example.com
+lang: de
 
-# Build settings
-theme: minima
+header_pages:
+  - termine.markdown
+  - musik.markdown
+  - kontakt.markdown
+
 google_analytics: G-70NSXF18LR
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - assets/logo.xcf
+
+kramdown:
+  hard_wrap: true # line breaks in Markdown (e.g. termine.markdown) are kept

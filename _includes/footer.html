@@ -1,0 +1,16 @@
+<footer class="site-footer">
+  <div class="wrapper footer-inner">
+    <div>
+      <p class="footer-title">{{ site.title }}</p>
+      <p>Volksmusik aus der steirisch-burgenländischen Grenzregion</p>
+    </div>
+    <div>
+      <p>{{ site.data.kontakt.name }}<br>
+        <a href="mailto:{{ site.data.kontakt.email }}">{{ site.data.kontakt.email }}</a><br>
+        <a href="tel:{{ site.data.kontakt.phone_link }}">{{ site.data.kontakt.phone }}</a></p>
+    </div>
+  </div>
+  <div class="wrapper footer-bottom">
+    <p>© {{ site.time | date: '%Y' }} {{ site.title }}</p>
+  </div>
+</footer>

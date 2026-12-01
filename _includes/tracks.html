@@ -1,0 +1,13 @@
+<ol class="tracks">
+  {%- for t in site.data.tracks %}
+  <li class="track">
+    <span class="track-no" aria-hidden="true">{{ forloop.index }}</span>
+    <div class="track-body">
+      <p class="track-title">{{ t.title }}</p>
+      <p class="track-credit">{{ t.credit }}</p>
+      <audio src="{{ '/assets/music/' | append: t.file | relative_url }}" controls preload="none"></audio>
+    </div>
+  </li>
+  {%- endfor %}
+</ol>
+<p class="note">sumt / ORF Steiermark (Livemitschnitt)</p>

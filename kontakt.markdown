@@ -2,8 +2,7 @@
 layout: page
 title: Kontakt
 permalink: /kontakt/
+lead: "Für Anfragen und Auftritte wenden Sie sich gerne an:"
 ---
 
-Gerhard Potzmann  
-[gpotzmann@yahoo.com](mailto:gpotzmann@yahoo.com)  
-Tel.: 0664 59 69 442
+{% include kontakt.html %}
